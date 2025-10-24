@@ -2,3 +2,4 @@ Hello world! I am learning git.
 Hello world! I am a student.
 I find that i come back to the first commit.
 Yes, and I want to get a new branch, which is named as "hot-fix".
+This is my hot-fix test.
